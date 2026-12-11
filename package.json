@@ -9,17 +9,17 @@
     "preview": "vite preview"
   },
   "devDependencies": {
-    "@hpcc-js/wasm-graphviz": "1.30.0",
-    "@lezer/common": "1.5.5",
+    "@hpcc-js/wasm-graphviz": "1.32.1",
+    "@lezer/common": "1.5.7",
     "@lezer/highlight": "1.2.5",
-    "@lezer/lr": "1.4.12",
+    "@lezer/lr": "1.4.13",
     "@prometheus-io/lezer-promql": "0.316.0",
     "typescript": "7.0.2",
-    "vite": "8.3.8"
+    "vite": "8.4.2"
   },
   "engines": {
     "node": ">=24.21.0",
     "npm": ">=11.19.0"
   },
-  "packageManager": "npm@12.2.2"
+  "packageManager": "npm@12.2.3"
 }
